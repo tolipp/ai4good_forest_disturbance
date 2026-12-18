@@ -244,6 +244,33 @@ The [released export](results/season_detection_20261218) has one row per event
 its 30-day matching window after the monitoring bounds. Its first alert per fold
 equals Table A6, which `tests/test_paper_assets.py` checks.
 
+## Recount winter wildfire training targets
+
+This diagnostic counts eligible December--February optical targets with a wildfire
+label before the training loss's hard-forgetting cutoff (335 days since the last
+evidence; age is zero during the evidence interval). It reconstructs targets from
+the benchmark metadata, using the same eligibility and label-assignment functions
+as training. It requires no predictions, weights, GPU or retraining.
+
+```bash
+uv run python -m scripts.count_winter_wildfire --data-root "$DISFOR_DATA_ROOT" \
+  --output-dir "$FD_WORK/winter_wildfire_counts"
+```
+
+The [verified export](results/winter_wildfire_20261218) contains per-fold counts
+and source checksums. There are **3,484** such observations: **3,465** belong to
+fires whose annotated start is outside winter and **19** to fires starting in winter.
+These are unique eligible acquisitions, counted once across all five held-out site
+sets. They are not multiplied by seeds or repeated appearances in training sets,
+and the alert-scoring monitoring bounds do not restrict this training diagnostic.
+The cutoff is essential: older targets retain their cause label in metadata even
+though the loss then uses only no disturbance. This recount does not reproduce
+the earlier 3,093 / 3,075 / 18 claim.
+
+The command exports the individual observations, counts and provenance to the
+chosen output directory. Winter and event season both use December--February,
+with event season determined by the annotated start.
+
 ## Check the published numbers
 
 ```bash

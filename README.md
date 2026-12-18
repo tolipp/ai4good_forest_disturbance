@@ -186,6 +186,7 @@ selections, and another model needs its own selection.
 | Appendix A.7, selection procedures | `scripts.compare_filter_validation`, [archive](docs/results/next_fold_validation_20261211) |
 | Figures A1–A4 | `scripts.plot_paper_figures` |
 | Figure A4, events by season | `scripts.export_season_counts`, [archive](docs/results/season_detection_20261218) |
+| Winter wildfire training-target recount | `scripts.count_winter_wildfire`, [definition and command](docs/paper_reproduction.md#recount-winter-wildfire-training-targets) |
 
 [Paper reproduction](docs/paper_reproduction.md) gives every command, the scoring policy
 and the expected numbers. The archives record the SHA-256 of every prediction file they score.
