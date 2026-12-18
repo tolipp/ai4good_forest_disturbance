@@ -247,10 +247,12 @@ equals Table A6, which `tests/test_paper_assets.py` checks.
 ## Recount winter wildfire training targets
 
 This diagnostic counts eligible December--February optical targets with a wildfire
-label before the training loss's hard-forgetting cutoff (335 days since the last
+label and a valid centre-pixel scene class before the training loss's hard-forgetting cutoff (335 days since the last
 evidence; age is zero during the evidence interval). It reconstructs targets from
 the benchmark metadata, using the same eligibility and label-assignment functions
-as training. It requires no predictions, weights, GPU or retraining.
+as training. It reads the centre-pixel scene classes from the raw S2 SCL arrays,
+using the same alignment and accepted codes (2, 4, 5, 6, 7) as the model's optical
+quality mask. It requires no reflectance images, predictions, weights, GPU or retraining.
 
 ```bash
 uv run python -m scripts.count_winter_wildfire --data-root "$DISFOR_DATA_ROOT" \
@@ -258,14 +260,16 @@ uv run python -m scripts.count_winter_wildfire --data-root "$DISFOR_DATA_ROOT" \
 ```
 
 The [verified export](results/winter_wildfire_20261218) contains per-fold counts
-and source checksums. There are **3,484** such observations: **3,465** belong to
-fires whose annotated start is outside winter and **19** to fires starting in winter.
+and source checksums. There are **3,093** such observations: **3,075** belong to
+fires whose annotated start is outside winter and **18** to fires starting in winter,
+reproducing the paper's counts.
 These are unique eligible acquisitions, counted once across all five held-out site
 sets. They are not multiplied by seeds or repeated appearances in training sets,
 and the alert-scoring monitoring bounds do not restrict this training diagnostic.
 The cutoff is essential: older targets retain their cause label in metadata even
-though the loss then uses only no disturbance. This recount does not reproduce
-the earlier 3,093 / 3,075 / 18 claim.
+though the loss then uses only no disturbance. The centre-pixel quality mask is
+also essential: counting all eligible targets gives 3,484, including 391 masked
+observations. The earlier release recount omitted this quality restriction.
 
 The command exports the individual observations, counts and provenance to the
 chosen output directory. Winter and event season both use December--February,

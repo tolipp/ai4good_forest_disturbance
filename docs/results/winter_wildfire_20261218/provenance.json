@@ -1,5 +1,16 @@
 {
-  "definition": "Eligible DJF S2 targets with a wildfire label before hard forgetting",
+  "definition": "Eligible DJF S2 targets with a valid centre-pixel scene class and wildfire label before hard forgetting",
+  "valid_centre_scl": [
+    2,
+    4,
+    5,
+    6,
+    7
+  ],
+  "quality_source": "Raw patches/<sample_id>.zarr/s2_scl; source centre [126,126], native SCL [63,63]",
+  "observations_before_quality_mask": 3484,
+  "masked_observations_excluded": 391,
+  "centre_quality_rows_sha256": "f0c565656b0b08cc646f512049c4489759e76cf50b228c05e7403923ea691015",
   "winter_months": [
     12,
     1,
@@ -23,9 +34,9 @@
   "seeds": "Not applicable: counts depend on data and labels, not predictions",
   "monitoring_bounds": "Not applied: these are training targets, not alert-scoring dates",
   "totals": {
-    "winter_observations": 3484,
-    "winter_start": 19,
-    "nonwinter_start": 3465
+    "winter_observations": 3093,
+    "winter_start": 18,
+    "nonwinter_start": 3075
   },
   "source_sha256": {
     "/zfs/ai4good/datasets/forest_disturbance/labels.parquet": "6b83be541c3e95de5ed9b22fb43fbed9348724d2dc21312fb2b19f8b1ce9549a",
