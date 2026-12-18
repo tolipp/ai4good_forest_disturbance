@@ -1,0 +1,37 @@
+{
+  "definition": "Eligible DJF S2 targets with a wildfire label before hard forgetting",
+  "winter_months": [
+    12,
+    1,
+    2
+  ],
+  "hard_forget_age_days_exclusive": 335,
+  "age_basis": "Days since end_evidence; zero during the evidence interval",
+  "target_selection": {
+    "days_before": 30,
+    "years_context": 1,
+    "days_context": 15
+  },
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "unit": "Unique eligible optical acquisition; each counted once across held-out sites",
+  "seeds": "Not applicable: counts depend on data and labels, not predictions",
+  "monitoring_bounds": "Not applied: these are training targets, not alert-scoring dates",
+  "totals": {
+    "winter_observations": 3484,
+    "winter_start": 19,
+    "nonwinter_start": 3465
+  },
+  "source_sha256": {
+    "/zfs/ai4good/datasets/forest_disturbance/labels.parquet": "6b83be541c3e95de5ed9b22fb43fbed9348724d2dc21312fb2b19f8b1ce9549a",
+    "/zfs/ai4good/datasets/forest_disturbance/zarr_frames.parquet": "9077a1a3b097fb50194fa951612b5b69bdd7d42aa5ca519e4e314af1d64b7e01",
+    "/zfs/ai4good/datasets/forest_disturbance/splits.parquet": "19606d59e10ff6b78a5495c0077ee90639691344c3bc36b6cf0b6898af46bec1",
+    "configs/hourly_weather_multiyear.yaml": "b5d23f1a755e7c6543f528be6aea3574c336ed7978f0e1e92720b7953805bdbd",
+    "configs/label_mapping.yaml": "fb80a80804947034d77fac962b13efc3ed0da9380fffc3a718584ead668bb509"
+  }
+}

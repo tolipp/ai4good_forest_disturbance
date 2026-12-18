@@ -15,6 +15,17 @@ from scripts.plot_paper_figures import CAUSES, SEASONS, figure_data, loss_curves
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def test_static_map_outlines_are_bundled_and_readable():
+    source = ROOT / "forest_disturbance/viz/assets/europe_outline.npz"
+    assert source.read_bytes() == (ROOT / "docs/figures/europe_outline.npz").read_bytes()
+    with np.load(source, allow_pickle=False) as outlines:
+        assert outlines.files
+        for name in outlines.files:
+            polygon = outlines[name]
+            assert polygon.ndim == 2 and polygon.shape[1] == 2
+            assert len(polygon) >= 3 and np.isfinite(polygon).all()
+
+
 def test_recommended_filter_is_the_fold_median_and_changes_no_training_settings():
     base = load_config(ROOT / "configs/hourly_weather_multiyear.yaml")
     recommended = load_config(ROOT / "configs/hourly_weather_multiyear_recommended.yaml")

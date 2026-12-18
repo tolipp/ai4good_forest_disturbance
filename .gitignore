@@ -23,3 +23,7 @@ config
 *.npz
 *.npy
 *.zarr/
+
+# Small static map outlines are source assets, not generated caches.
+!/docs/figures/europe_outline.npz
+!/forest_disturbance/viz/assets/europe_outline.npz
