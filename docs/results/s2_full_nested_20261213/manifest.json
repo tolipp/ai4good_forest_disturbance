@@ -1,0 +1,888 @@
+{
+  "candidate": "S2 satellite inputs plus three-year weather; no S1 values or timestamps",
+  "plans": [
+    {
+      "outer_fold": 0,
+      "validation_fold": 1,
+      "training_folds": [
+        2,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        0
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 0,
+      "validation_fold": 1,
+      "training_folds": [
+        2,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        0
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 0,
+      "validation_fold": 1,
+      "training_folds": [
+        2,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        0
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 0,
+      "validation_fold": 2,
+      "training_folds": [
+        1,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        0
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 0,
+      "validation_fold": 2,
+      "training_folds": [
+        1,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        0
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 0,
+      "validation_fold": 2,
+      "training_folds": [
+        1,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        0
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 0,
+      "validation_fold": 3,
+      "training_folds": [
+        1,
+        2,
+        4
+      ],
+      "excluded_folds": [
+        0
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 0,
+      "validation_fold": 3,
+      "training_folds": [
+        1,
+        2,
+        4
+      ],
+      "excluded_folds": [
+        0
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 0,
+      "validation_fold": 3,
+      "training_folds": [
+        1,
+        2,
+        4
+      ],
+      "excluded_folds": [
+        0
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 0,
+      "validation_fold": 4,
+      "training_folds": [
+        1,
+        2,
+        3
+      ],
+      "excluded_folds": [
+        0
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 0,
+      "validation_fold": 4,
+      "training_folds": [
+        1,
+        2,
+        3
+      ],
+      "excluded_folds": [
+        0
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 0,
+      "validation_fold": 4,
+      "training_folds": [
+        1,
+        2,
+        3
+      ],
+      "excluded_folds": [
+        0
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 1,
+      "validation_fold": 0,
+      "training_folds": [
+        2,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        1
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 1,
+      "validation_fold": 0,
+      "training_folds": [
+        2,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        1
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 1,
+      "validation_fold": 0,
+      "training_folds": [
+        2,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        1
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 1,
+      "validation_fold": 2,
+      "training_folds": [
+        0,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        1
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 1,
+      "validation_fold": 2,
+      "training_folds": [
+        0,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        1
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 1,
+      "validation_fold": 2,
+      "training_folds": [
+        0,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        1
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 1,
+      "validation_fold": 3,
+      "training_folds": [
+        0,
+        2,
+        4
+      ],
+      "excluded_folds": [
+        1
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 1,
+      "validation_fold": 3,
+      "training_folds": [
+        0,
+        2,
+        4
+      ],
+      "excluded_folds": [
+        1
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 1,
+      "validation_fold": 3,
+      "training_folds": [
+        0,
+        2,
+        4
+      ],
+      "excluded_folds": [
+        1
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 1,
+      "validation_fold": 4,
+      "training_folds": [
+        0,
+        2,
+        3
+      ],
+      "excluded_folds": [
+        1
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 1,
+      "validation_fold": 4,
+      "training_folds": [
+        0,
+        2,
+        3
+      ],
+      "excluded_folds": [
+        1
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 1,
+      "validation_fold": 4,
+      "training_folds": [
+        0,
+        2,
+        3
+      ],
+      "excluded_folds": [
+        1
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 2,
+      "validation_fold": 0,
+      "training_folds": [
+        1,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        2
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 2,
+      "validation_fold": 0,
+      "training_folds": [
+        1,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        2
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 2,
+      "validation_fold": 0,
+      "training_folds": [
+        1,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        2
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 2,
+      "validation_fold": 1,
+      "training_folds": [
+        0,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        2
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 2,
+      "validation_fold": 1,
+      "training_folds": [
+        0,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        2
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 2,
+      "validation_fold": 1,
+      "training_folds": [
+        0,
+        3,
+        4
+      ],
+      "excluded_folds": [
+        2
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 2,
+      "validation_fold": 3,
+      "training_folds": [
+        0,
+        1,
+        4
+      ],
+      "excluded_folds": [
+        2
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 2,
+      "validation_fold": 3,
+      "training_folds": [
+        0,
+        1,
+        4
+      ],
+      "excluded_folds": [
+        2
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 2,
+      "validation_fold": 3,
+      "training_folds": [
+        0,
+        1,
+        4
+      ],
+      "excluded_folds": [
+        2
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 2,
+      "validation_fold": 4,
+      "training_folds": [
+        0,
+        1,
+        3
+      ],
+      "excluded_folds": [
+        2
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 2,
+      "validation_fold": 4,
+      "training_folds": [
+        0,
+        1,
+        3
+      ],
+      "excluded_folds": [
+        2
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 2,
+      "validation_fold": 4,
+      "training_folds": [
+        0,
+        1,
+        3
+      ],
+      "excluded_folds": [
+        2
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 3,
+      "validation_fold": 0,
+      "training_folds": [
+        1,
+        2,
+        4
+      ],
+      "excluded_folds": [
+        3
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 3,
+      "validation_fold": 0,
+      "training_folds": [
+        1,
+        2,
+        4
+      ],
+      "excluded_folds": [
+        3
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 3,
+      "validation_fold": 0,
+      "training_folds": [
+        1,
+        2,
+        4
+      ],
+      "excluded_folds": [
+        3
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 3,
+      "validation_fold": 1,
+      "training_folds": [
+        0,
+        2,
+        4
+      ],
+      "excluded_folds": [
+        3
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 3,
+      "validation_fold": 1,
+      "training_folds": [
+        0,
+        2,
+        4
+      ],
+      "excluded_folds": [
+        3
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 3,
+      "validation_fold": 1,
+      "training_folds": [
+        0,
+        2,
+        4
+      ],
+      "excluded_folds": [
+        3
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 3,
+      "validation_fold": 2,
+      "training_folds": [
+        0,
+        1,
+        4
+      ],
+      "excluded_folds": [
+        3
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 3,
+      "validation_fold": 2,
+      "training_folds": [
+        0,
+        1,
+        4
+      ],
+      "excluded_folds": [
+        3
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 3,
+      "validation_fold": 2,
+      "training_folds": [
+        0,
+        1,
+        4
+      ],
+      "excluded_folds": [
+        3
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 3,
+      "validation_fold": 4,
+      "training_folds": [
+        0,
+        1,
+        2
+      ],
+      "excluded_folds": [
+        3
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 3,
+      "validation_fold": 4,
+      "training_folds": [
+        0,
+        1,
+        2
+      ],
+      "excluded_folds": [
+        3
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 3,
+      "validation_fold": 4,
+      "training_folds": [
+        0,
+        1,
+        2
+      ],
+      "excluded_folds": [
+        3
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 4,
+      "validation_fold": 0,
+      "training_folds": [
+        1,
+        2,
+        3
+      ],
+      "excluded_folds": [
+        4
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 4,
+      "validation_fold": 0,
+      "training_folds": [
+        1,
+        2,
+        3
+      ],
+      "excluded_folds": [
+        4
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 4,
+      "validation_fold": 0,
+      "training_folds": [
+        1,
+        2,
+        3
+      ],
+      "excluded_folds": [
+        4
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 4,
+      "validation_fold": 1,
+      "training_folds": [
+        0,
+        2,
+        3
+      ],
+      "excluded_folds": [
+        4
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 4,
+      "validation_fold": 1,
+      "training_folds": [
+        0,
+        2,
+        3
+      ],
+      "excluded_folds": [
+        4
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 4,
+      "validation_fold": 1,
+      "training_folds": [
+        0,
+        2,
+        3
+      ],
+      "excluded_folds": [
+        4
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 4,
+      "validation_fold": 2,
+      "training_folds": [
+        0,
+        1,
+        3
+      ],
+      "excluded_folds": [
+        4
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 4,
+      "validation_fold": 2,
+      "training_folds": [
+        0,
+        1,
+        3
+      ],
+      "excluded_folds": [
+        4
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 4,
+      "validation_fold": 2,
+      "training_folds": [
+        0,
+        1,
+        3
+      ],
+      "excluded_folds": [
+        4
+      ],
+      "seed": 2
+    },
+    {
+      "outer_fold": 4,
+      "validation_fold": 3,
+      "training_folds": [
+        0,
+        1,
+        2
+      ],
+      "excluded_folds": [
+        4
+      ],
+      "seed": 0
+    },
+    {
+      "outer_fold": 4,
+      "validation_fold": 3,
+      "training_folds": [
+        0,
+        1,
+        2
+      ],
+      "excluded_folds": [
+        4
+      ],
+      "seed": 1
+    },
+    {
+      "outer_fold": 4,
+      "validation_fold": 3,
+      "training_folds": [
+        0,
+        1,
+        2
+      ],
+      "excluded_folds": [
+        4
+      ],
+      "seed": 2
+    }
+  ],
+  "outer_predictions": {
+    "0": [
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_0/predictions/epoch_019.parquet",
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_0_seed_1/predictions/epoch_019.parquet",
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_0_seed_2/predictions/epoch_019.parquet"
+    ],
+    "1": [
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_1/predictions/epoch_019.parquet",
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_1_seed_1/predictions/epoch_019.parquet",
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_1_seed_2/predictions/epoch_019.parquet"
+    ],
+    "2": [
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_2/predictions/epoch_019.parquet",
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_2_seed_1/predictions/epoch_019.parquet",
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_2_seed_2/predictions/epoch_019.parquet"
+    ],
+    "3": [
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_3/predictions/epoch_019.parquet",
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_3_seed_1/predictions/epoch_019.parquet",
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_3_seed_2/predictions/epoch_019.parquet"
+    ],
+    "4": [
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_4/predictions/epoch_019.parquet",
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_4_seed_1/predictions/epoch_019.parquet",
+      "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_4_seed_2/predictions/epoch_019.parquet"
+    ]
+  },
+  "input_sha256": {
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_0/predictions/epoch_019.parquet": "f687eee9d0724909f8ce3075d45fad45e90617b0a8b890625aa70624908b7ae5",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_0/config.yaml": "3524b97d455acef23da63b7c48995974f62d92a1b7c840e79de09b4303134daf",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_0_seed_1/predictions/epoch_019.parquet": "b86f8a9e57a8d72ffb8e1bee038fc48031d7a4ccae618b8138d4cd7656dd516a",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_0_seed_1/config.yaml": "257b98158e7e557739f68d6d56ee0674c9f8dfa117856aa299f291589786c885",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_0_seed_2/predictions/epoch_019.parquet": "2c4e36bc80afe84c1517613156d5f84c850cb5870fa4e9b1d1ed54f416f4fe72",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_0_seed_2/config.yaml": "ecc208261081e192266933926f833b1ad2d7edb31c311258ba29700712c5ab73",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_1/predictions/epoch_019.parquet": "7823f7dc8962e61396b6cd6588562c75cdc4c986b1b38854553043b44cce4e6e",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_1/config.yaml": "5a06a86abf5ad2b21821ab157c9bc9bff815d4dd2c88915f1d85725d96187112",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_1_seed_1/predictions/epoch_019.parquet": "e75af21d1d8bc7e9de48ab2eb59d91a27d7e93dace38b75bc7a065753f7bd2d6",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_1_seed_1/config.yaml": "05efe306d8bdde2fdaaffa238ac3177a1aef3ab4aff5c6c2550ad87ea1973da4",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_1_seed_2/predictions/epoch_019.parquet": "21645d8e981672eefb99d612e8be44af7163df582b8bae422111e27144fff6e0",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_1_seed_2/config.yaml": "4a939ec8dd25edf46c89e37707083e3cb9692641a831ee0a95edc45c9a7ed31c",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_2/predictions/epoch_019.parquet": "fb7cf2b81c8845ad7609bd5a54a868bd55dcab477a081979fa963081b705a55a",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_2/config.yaml": "b228cfa092a2db917bb760d78b893505a458a7c15f9a01c78d7c946a851e834c",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_2_seed_1/predictions/epoch_019.parquet": "e814cd2dcfb85dfae221ae5e2b973222834b8cadf1c33fd78d71be289dbe287a",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_2_seed_1/config.yaml": "e5a3ee494847ded0c2ffdc189bc5a8e9a5fecf6de06ff415d5e3ceef98e75734",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_2_seed_2/predictions/epoch_019.parquet": "26b25e2d3cd9a87bf3f61f7699d09874f6731db9c7a16525389e9984d8162648",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_2_seed_2/config.yaml": "a04e1f686655d36e841659cac72194913c58763d06bf45969d52cf3fd506f17c",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_3/predictions/epoch_019.parquet": "0de1e1be94694768f42760a13de1734f23abfa044322c7940b0613a256dca805",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_3/config.yaml": "ef42cbe8e66e5cbcd826db0ca9bf01f57847509630c0398c805c6ee8c7e94867",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_3_seed_1/predictions/epoch_019.parquet": "807aebcd8fd702da98477da090fae4a276dc2e8e8b707a0e5763338ac2d857c8",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_3_seed_1/config.yaml": "92ff6ee1c1b703c467c092ed341b573004917202ea6112a1ba15d05f905eaf89",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_3_seed_2/predictions/epoch_019.parquet": "b75676878f214c924c291c5e05cd8604834fa4e032fc76e8a1a7ee488a5e5dd4",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_3_seed_2/config.yaml": "d7c5f08fb70aa0b0609cc750dbf9c8bb001153797e3561fc2b9992e294ab02a4",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_4/predictions/epoch_019.parquet": "720ac462e652741fd992e00f6249c74de2ce04bcb18ad6df6e13f9b2d0b60bb1",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_4/config.yaml": "930b596264fcb104fb981fc4dd50e47a6ab757f5a6cd24f41ba819b278d478b4",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_4_seed_1/predictions/epoch_019.parquet": "4ae5d9afb70a7ae7c4e97b91014ae9d7014da152b48948d527a2088f25d5799a",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_4_seed_1/config.yaml": "1d021a0c6b0efb16a1e541a2d16fc02a90cacdaed0010e9c040c41936a0eacef",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_4_seed_2/predictions/epoch_019.parquet": "1c49e4e84d11dc7b749454217fdc24985034f3d587ea23b0e59e3a34a6de32a9",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_4_seed_2/config.yaml": "aad74ae61f0cc74eb66258e6aa853c6239d80e3a878a0e6597afc277d975d11b",
+    "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/predictions.parquet": "3f0305a00db8d0dfdf8eb9efe4e87fc615dcf5ab3e10e62d3df41706592700d2",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/final_report.json": "09f5e7f69fed9441c00fe2ed1d9aa6b3de95866171d7fa2b1046e06252965b4d"
+  },
+  "dependency": "/zfs/ai4good/student/tolipp/work/experiments/cyclic_ablations_20261213/status.json",
+  "cyclic_experiment": "/zfs/ai4good/student/tolipp/work/experiments/cyclic_ablations_20261213",
+  "data_sha256": {
+    "labels.parquet": "6b83be541c3e95de5ed9b22fb43fbed9348724d2dc21312fb2b19f8b1ce9549a",
+    "splits.parquet": "19606d59e10ff6b78a5495c0077ee90639691344c3bc36b6cf0b6898af46bec1",
+    "zarr_frames.parquet": "9077a1a3b097fb50194fa951612b5b69bdd7d42aa5ca519e4e314af1d64b7e01"
+  },
+  "priority": true,
+  "reusable_cyclic_plans": [],
+  "new_inner_trainings": 60,
+  "reused_cyclic_inner_models": 0,
+  "reused_outer_models": 15,
+  "alpha_grid": [
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "threshold_grid": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    12
+  ],
+  "objective": "per-class mean F1 at 14 and 30 days",
+  "s1s2_reference": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/final_report.json",
+  "limitations": [
+    "Candidate chosen after reviewing prior held-out results; conditional comparison on this benchmark.",
+    "Calibration models train on three folds; outer test models train on four folds, matching the S1+S2 nested protocol."
+  ]
+}

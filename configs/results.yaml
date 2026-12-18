@@ -1,0 +1,50 @@
+# Saved predictions and fixed model combinations used for the experiments.
+predictions: '{family}/fold{fold}/seed{seed}/predictions.parquet'
+checkpoint: '{family}/fold{fold}/seed{seed}/weights.pt'
+default_comparisons:
+  - baseline
+  - fast_baseline
+  - normal_seed0
+  - weather_seed0
+  - normal_consensus
+  - weather_consensus
+  - mixed_consensus
+  - sentinel2_seed0
+  - balanced_families
+comparisons:
+  normal_seed0:
+    members: [{"family": "normal", "seed": 0}]
+  normal_seed1:
+    members: [{"family": "normal", "seed": 1}]
+  normal_seed2:
+    members: [{"family": "normal", "seed": 2}]
+  normal_consensus:
+    members: [{"family": "normal", "seed": 0}, {"family": "normal", "seed": 1}, {"family": "normal", "seed": 2}]
+    rule: closest_pair
+  weather_seed0:
+    members: [{"family": "weather", "seed": 0}]
+  weather_seed1:
+    members: [{"family": "weather", "seed": 1}]
+  weather_seed2:
+    members: [{"family": "weather", "seed": 2}]
+  weather_consensus:
+    members: [{"family": "weather", "seed": 0}, {"family": "weather", "seed": 1}, {"family": "weather", "seed": 2}]
+    rule: closest_pair
+  baseline:
+    members: [{"family": "baseline", "seed": 0}]
+  fast_baseline:
+    members: [{"family": "fast_baseline", "seed": 0}]
+  sentinel2_seed0:
+    members: [{"family": "sentinel2", "seed": 0}]
+  mixed_consensus:
+    members: [{"family": "normal", "seed": 0}, {"family": "normal", "seed": 1}, {"family": "normal", "seed": 2}, {"family": "weather", "seed": 0}, {"family": "weather", "seed": 1}, {"family": "weather", "seed": 2}]
+    rule: closest_three_of_six
+  balanced_families:
+    members: [{"family": "normal", "seed": 0}, {"family": "normal", "seed": 1}, {"family": "normal", "seed": 2}, {"family": "weather", "seed": 0}, {"family": "weather", "seed": 1}, {"family": "weather", "seed": 2}]
+    rule: balanced_families
+  six_mean:
+    members: [{"family": "normal", "seed": 0}, {"family": "normal", "seed": 1}, {"family": "normal", "seed": 2}, {"family": "weather", "seed": 0}, {"family": "weather", "seed": 1}, {"family": "weather", "seed": 2}]
+    rule: mean
+  six_corrected_mean:
+    members: [{"family": "normal", "seed": 0}, {"family": "normal", "seed": 1}, {"family": "normal", "seed": 2}, {"family": "weather", "seed": 0}, {"family": "weather", "seed": 1}, {"family": "weather", "seed": 2}]
+    rule: corrected_mean

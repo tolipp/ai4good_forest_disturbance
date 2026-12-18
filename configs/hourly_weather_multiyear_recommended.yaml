@@ -1,0 +1,21 @@
+# Table A4: medians of the five optical+radar outer-fold filter selections.
+# For future use of this model. This combined setting was NOT evaluated as a
+# held-out system; the paper's scores use a separate selection for each fold.
+extends: hourly_weather_multiyear.yaml
+run_name: hourly_weather_multiyear_recommended_filter
+evaluation:
+  operational:
+    alpha:
+      Clear Cut: 0.85
+      Thinning: 0.70
+      Salvage: 0.40
+      Wildfire: 0.30
+      Wind: 0.60
+      Biotic: 0.95
+    threshold:
+      Clear Cut: 1.0
+      Thinning: 1.0
+      Salvage: 1.0
+      Wildfire: 1.0
+      Wind: 1.0
+      Biotic: 3.0

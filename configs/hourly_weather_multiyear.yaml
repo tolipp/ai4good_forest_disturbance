@@ -1,0 +1,7 @@
+# Fixed three-year hourly weather experiment, restored on the research-release workflow.
+extends: hourly_weather.yaml
+data:
+  hourly_weather_cache: ${FD_WORK}/cache/hourly_weather_multiyear
+model:
+  weather_history_years: 3
+run_name: hourly_weather_multiyear

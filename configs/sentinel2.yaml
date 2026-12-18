@@ -1,0 +1,7 @@
+# Normal model using Sentinel-2 inputs only; original targets and batch ordering.
+extends: causal_pixel_spatial_unpooled.yaml
+data:
+  sensors: [s2]
+logger:
+  project: forest-disturbance
+run_name: sentinel2

@@ -1,0 +1,4 @@
+# Same three-year recipe; only seed and run label differ.
+extends: hourly_weather_multiyear.yaml
+seed: 2
+run_name: hourly_weather_multiyear_seed2

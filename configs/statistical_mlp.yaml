@@ -1,0 +1,38 @@
+# Original center-pixel S2 baseline: 10 epochs, batch 16, fixed learning rate.
+extends: common.yaml
+run_name: statistical_mlp
+output_root: runs
+data:
+  sensors: [s2]
+  reader: pixel_cache
+  image_size: 1
+  batch_size: 16
+  num_workers: 8
+  sampling_alpha: 0.5
+  normalization:
+    s2:
+      mean: [1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000]
+      std: [10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000]
+    s1:
+      mean: [0, 0]
+      std: [100, 100]
+model:
+  name: statistical_mlp
+  frame_dim: 32
+  frame_hidden_dims: []
+  stats_mlp_dim: 64
+  stats_mlp_hidden_dims: [64]
+  statistics: [mean, std]
+  series_dim: 64
+  series_hidden_dims: []
+  trunk_dim: 128
+  trunk_hidden_dims: [128]
+  dropout: 0.0
+optimizer:
+  lr: 0.001
+trainer:
+  accelerator: auto
+  max_epochs: 10
+logger:
+  kind: wandb
+  project: ai4good-forest-disturbance

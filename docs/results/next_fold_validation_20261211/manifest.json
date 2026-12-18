@@ -1,0 +1,293 @@
+{
+  "protocol": "train three folds; validate next fold; test current fold; no refit",
+  "records": [
+    {
+      "test_fold": 0,
+      "validation_fold": 1,
+      "training_folds": [
+        2,
+        3,
+        4
+      ],
+      "seed": 0,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_0/validation_1/seed_0/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_0/validation_1/seed_0/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_0_validation_1_seed_0.yaml"
+    },
+    {
+      "test_fold": 0,
+      "validation_fold": 1,
+      "training_folds": [
+        2,
+        3,
+        4
+      ],
+      "seed": 1,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_0/validation_1/seed_1/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_0/validation_1/seed_1/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_0_validation_1_seed_1.yaml"
+    },
+    {
+      "test_fold": 0,
+      "validation_fold": 1,
+      "training_folds": [
+        2,
+        3,
+        4
+      ],
+      "seed": 2,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_0/validation_1/seed_2/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_0/validation_1/seed_2/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_0_validation_1_seed_2.yaml"
+    },
+    {
+      "test_fold": 1,
+      "validation_fold": 2,
+      "training_folds": [
+        0,
+        3,
+        4
+      ],
+      "seed": 0,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_1/validation_2/seed_0/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_1/validation_2/seed_0/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_1_validation_2_seed_0.yaml"
+    },
+    {
+      "test_fold": 1,
+      "validation_fold": 2,
+      "training_folds": [
+        0,
+        3,
+        4
+      ],
+      "seed": 1,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_1/validation_2/seed_1/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_1/validation_2/seed_1/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_1_validation_2_seed_1.yaml"
+    },
+    {
+      "test_fold": 1,
+      "validation_fold": 2,
+      "training_folds": [
+        0,
+        3,
+        4
+      ],
+      "seed": 2,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_1/validation_2/seed_2/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_1/validation_2/seed_2/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_1_validation_2_seed_2.yaml"
+    },
+    {
+      "test_fold": 2,
+      "validation_fold": 3,
+      "training_folds": [
+        0,
+        1,
+        4
+      ],
+      "seed": 0,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_2/validation_3/seed_0/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_2/validation_3/seed_0/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_2_validation_3_seed_0.yaml"
+    },
+    {
+      "test_fold": 2,
+      "validation_fold": 3,
+      "training_folds": [
+        0,
+        1,
+        4
+      ],
+      "seed": 1,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_2/validation_3/seed_1/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_2/validation_3/seed_1/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_2_validation_3_seed_1.yaml"
+    },
+    {
+      "test_fold": 2,
+      "validation_fold": 3,
+      "training_folds": [
+        0,
+        1,
+        4
+      ],
+      "seed": 2,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_2/validation_3/seed_2/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_2/validation_3/seed_2/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_2_validation_3_seed_2.yaml"
+    },
+    {
+      "test_fold": 3,
+      "validation_fold": 4,
+      "training_folds": [
+        0,
+        1,
+        2
+      ],
+      "seed": 0,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_3/validation_4/seed_0/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_3/validation_4/seed_0/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_3_validation_4_seed_0.yaml"
+    },
+    {
+      "test_fold": 3,
+      "validation_fold": 4,
+      "training_folds": [
+        0,
+        1,
+        2
+      ],
+      "seed": 1,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_3/validation_4/seed_1/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_3/validation_4/seed_1/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_3_validation_4_seed_1.yaml"
+    },
+    {
+      "test_fold": 3,
+      "validation_fold": 4,
+      "training_folds": [
+        0,
+        1,
+        2
+      ],
+      "seed": 2,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_3/validation_4/seed_2/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_3/validation_4/seed_2/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_3_validation_4_seed_2.yaml"
+    },
+    {
+      "test_fold": 4,
+      "validation_fold": 0,
+      "training_folds": [
+        1,
+        2,
+        3
+      ],
+      "seed": 0,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_4/validation_0/seed_0/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_4/validation_0/seed_0/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_4_validation_0_seed_0.yaml"
+    },
+    {
+      "test_fold": 4,
+      "validation_fold": 0,
+      "training_folds": [
+        1,
+        2,
+        3
+      ],
+      "seed": 1,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_4/validation_0/seed_1/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_4/validation_0/seed_1/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_4_validation_0_seed_1.yaml"
+    },
+    {
+      "test_fold": 4,
+      "validation_fold": 0,
+      "training_folds": [
+        1,
+        2,
+        3
+      ],
+      "seed": 2,
+      "checkpoint": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_4/validation_0/seed_2/checkpoints/last.ckpt",
+      "validation_predictions": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_4/validation_0/seed_2/predictions/epoch_019.parquet",
+      "training_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_4_validation_0_seed_2.yaml"
+    }
+  ],
+  "input_sha256": {
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/final_report.json": "09f5e7f69fed9441c00fe2ed1d9aa6b3de95866171d7fa2b1046e06252965b4d",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_0/validation_1/seed_0/checkpoints/last.ckpt": "efe879bffcfcaf43f1288044935a1757b09bca6008b8a8d4921abfeaea293e9d",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_0/validation_1/seed_0/predictions/epoch_019.parquet": "166769c3c07f1c6cd075430e929194d15113f8308c2890e2ce7ca190dbb83488",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_0_validation_1_seed_0.yaml": "9c6c3d5c9e5b8be4fb7be37bfdfa78e0fc4d99d32b59139acf41c855afd14899",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_0/validation_1/seed_1/checkpoints/last.ckpt": "a77789fd63571049770e0cc4ed255c876b946a89735eb6f53a9f99113cee8845",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_0/validation_1/seed_1/predictions/epoch_019.parquet": "6311fae8b7a8e566c5b71521ece428eb3aa8c882f408925f2359718b6f9d5ac9",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_0_validation_1_seed_1.yaml": "c10ba7d343d44272614a4559f066b328f9746b9046c85a252fd1e3b70bd0b1f1",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_0/validation_1/seed_2/checkpoints/last.ckpt": "2d612a76a3b24c9f0af7e8b23faedec66a44ef4e5644a40be0e9203056a977c6",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_0/validation_1/seed_2/predictions/epoch_019.parquet": "b75e8663b7f2620584ea65ddc5cbf259aa72b97e03bd1479e18afc2fbd322779",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_0_validation_1_seed_2.yaml": "134e31fa5c01e42f1e67e85ffdffb8a713b71583775e73fee68f00c6c4dfc965",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_1/validation_2/seed_0/checkpoints/last.ckpt": "34272913f9d6a1cc855514758c4ba8630e8a80b938ceaba087ad7b0d5ca93c80",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_1/validation_2/seed_0/predictions/epoch_019.parquet": "c5931edc89ee58492ba27c721925ae19a7cbe224806fc7f3b26834600718d0fc",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_1_validation_2_seed_0.yaml": "507167d622b4689123824b2584ddd93f1a3a4af7336bdd1877f70bc8aa0144fb",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_1/validation_2/seed_1/checkpoints/last.ckpt": "5b21b1d41a10e893dcd5a8850162cc5e191d0909cfec39d660a838ab5cbcc8be",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_1/validation_2/seed_1/predictions/epoch_019.parquet": "0621aed76cb0e68ac669dd90fd99464282a6125b75ca2c4dcfd17ca4bd1eb264",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_1_validation_2_seed_1.yaml": "f5f0a73b4d079dbcadd0a1fd3608930ac1761d74ebdc597da129f85c929204a0",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_1/validation_2/seed_2/checkpoints/last.ckpt": "ef455609d1b2e969df6049745852032f448b20f0edf1e70493f99a7d5e525de4",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_1/validation_2/seed_2/predictions/epoch_019.parquet": "07b55f9008a795afac977c280a7e09e4821edb8a454233a41498073f5e6984a6",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_1_validation_2_seed_2.yaml": "6bbb8352990f9bb4541e8f5e0551b778d79f469ca652fa902e859312f3f844ee",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_2/validation_3/seed_0/checkpoints/last.ckpt": "950382b8ac67183c8539a92c467ef97565bc952ee2a95aae8b45e3c335c4a4fd",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_2/validation_3/seed_0/predictions/epoch_019.parquet": "4459edca3826a19078691379c8cad44d5c20754e62e7abbef02be77760111e3b",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_2_validation_3_seed_0.yaml": "924c435ac52722c3af518c185ae6a2a95e32342e6aac64bf1ad741e3782d65f5",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_2/validation_3/seed_1/checkpoints/last.ckpt": "f5bd27d17cdb5e589b1675960fafe8066ae1bb0e672f59dfc6d13072faa65532",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_2/validation_3/seed_1/predictions/epoch_019.parquet": "314a98953d44112253ba4379f74ab2d926e856510de3b9e560a5c8b00679d848",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_2_validation_3_seed_1.yaml": "7be83e2176e9b415adc8fb5d8e65622b97434c1a353e604c071943ef5d9d1eb5",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_2/validation_3/seed_2/checkpoints/last.ckpt": "41c3b3adb3d6a842061f0c605c80b5a05ad50f8e8e882218f7d47f1e84b24fb6",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_2/validation_3/seed_2/predictions/epoch_019.parquet": "8a640dc0ffefbf13095bf2409f9f3f77c46fa5bf88d80a58c4bdf277c8d79483",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_2_validation_3_seed_2.yaml": "94555dd505178eb4018a47eda7d63e69adc62ffa215e0816df2d574ba75120a8",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_3/validation_4/seed_0/checkpoints/last.ckpt": "deb5950594f6911e8f294d0995e9776e1b52f97d00659e49e6fb34bc3f919520",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_3/validation_4/seed_0/predictions/epoch_019.parquet": "08f6cdf1563edfc54bd751efb176dded96a300bc7164bd5daf88dbf1ace1d6f6",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_3_validation_4_seed_0.yaml": "797a3df7cdb8ed667f7379b4a45b7b9423426da0ab40f456b43aab57aed938a1",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_3/validation_4/seed_1/checkpoints/last.ckpt": "bfd1ab446a74067791ee0705b4dd11c5d710143c18c8fc2dcade0ba42912f013",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_3/validation_4/seed_1/predictions/epoch_019.parquet": "726c641290793b13bb26fd9510e87a4a525cf27a0e70f1408eaf486ff888bb8e",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_3_validation_4_seed_1.yaml": "431f513db451187b608482214327d70363801928ef2bd15948f859ada5d230a1",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_3/validation_4/seed_2/checkpoints/last.ckpt": "a623d7f54365d9530d954117b32d499e89a5d5197ddda0f7356b080f3480139c",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_3/validation_4/seed_2/predictions/epoch_019.parquet": "83357202eebe115f670a0adab760da97bd11ae3997e89edd50f8bb9867bbd4ee",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_3_validation_4_seed_2.yaml": "cbb8bf2bab90d922d7207fe743c0378a2c08ba931bdc449f9def9d89ef63e5fc",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_4/validation_0/seed_0/checkpoints/last.ckpt": "1e0d379a76f0d52e4a9cdf9ab8b73cd6bd2f92aa6849734365697c928e361adb",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_4/validation_0/seed_0/predictions/epoch_019.parquet": "611716dae535ba517d576cc4ee13c93f2df3f2c063bd26818f8975b595627155",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_4_validation_0_seed_0.yaml": "580f35c74e1f4aa593980f0979332defc7117867cc702463be609faa4a4f2a2c",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_4/validation_0/seed_1/checkpoints/last.ckpt": "75c0328a4b42da2952170e2df2406a2ed8c6dab9940a13cc77edd3a7c09814fc",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_4/validation_0/seed_1/predictions/epoch_019.parquet": "5921efc1d8de0b13abe1c40844c11816c1704d6abb8be508b707dd4c4d5c64d1",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_4_validation_0_seed_1.yaml": "08a6fb0a644a3c3b36bfdfabb584db5c6f6ee0106c65429ede9e56baa34342a7",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_4/validation_0/seed_2/checkpoints/last.ckpt": "f25b06cbdf2c2fd114a26b155ff4d88e75f87f912b589bbbbe1c28e4a1ee1065",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/runs/outer_4/validation_0/seed_2/predictions/epoch_019.parquet": "f311c46ce1b1e6923d30143277ea12b7be8bd7a1fbb3dc55c75c7a6b064c5a0a",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_4_validation_0_seed_2.yaml": "42d035c0c8b0bb2b44a68bf93bf853ef4b2a621ddb257e7b81cb2ad08d7cfc9f"
+  },
+  "data_sha256": {
+    "labels.parquet": "6b83be541c3e95de5ed9b22fb43fbed9348724d2dc21312fb2b19f8b1ce9549a",
+    "splits.parquet": "19606d59e10ff6b78a5495c0077ee90639691344c3bc36b6cf0b6898af46bec1",
+    "zarr_frames.parquet": "9077a1a3b097fb50194fa951612b5b69bdd7d42aa5ca519e4e314af1d64b7e01"
+  },
+  "reference_config": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/configs/outer_0_validation_1_seed_0.yaml",
+  "previous_nested_report": "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/final_report.json",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "new_trainings": 0,
+  "new_test_inferences": 15,
+  "filter_objective": "per-class mean F1 at 14 and 30 days",
+  "alpha_grid": [
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "threshold_grid": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    12
+  ],
+  "tie_rule": "first maximum in ascending alpha then threshold order",
+  "limitations": [
+    "C-only continuation was requested after pilot results; it is not a newly predeclared primary.",
+    "Inner training uses 60% of locations and outer OOF models used 80%.",
+    "Legacy weather-cache source lineage is incomplete."
+  ]
+}

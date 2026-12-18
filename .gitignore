@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+wandb/
+logs/
+*.log
+.pytest_cache/
+.ruff_cache/
+dev/
+config
+
+# Large derived artifacts and local environments belong outside the source tree.
+/.venv*/
+/data/
+/cache/
+/artifacts/
+/dist/
+*.egg-info/
+*.ckpt
+*.pt
+*.parquet
+*.npz
+*.npy
+*.zarr/

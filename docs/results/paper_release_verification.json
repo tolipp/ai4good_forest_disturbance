@@ -1,0 +1,46 @@
+{
+  "verified_utc": "2026-12-17T18:29:01.126179+00:00",
+  "base_commit": "7da5fc3",
+  "method": "CPU rescoring of original held-out prediction tables with current release code and archived filter selections; no retraining",
+  "s2_pooled_f1_max_abs_difference": 0,
+  "a7_pooled_metrics_max_abs_difference": 0.0,
+  "s2_outer_folds": 5,
+  "a7_test_folds": 5,
+  "a7_procedures": [
+    "default_filter",
+    "single_validation",
+    "nested_validation_same_predictions"
+  ],
+  "selection_grid_verification": "All ten archived grid winners checked by tests/test_paper_release.py",
+  "gpu_inference": "Existing test exports reused; fresh GPU exports not rerun",
+  "paper_tables": {
+    "verified_utc": "2026-12-17",
+    "archive": "docs/results/paper_tables_20261217/results.json",
+    "method": "CPU scoring of the original held-out prediction tables with scripts/paper_tables.py; no retraining",
+    "checked": [
+      "Table 1 (10 rows)",
+      "Table 2 (6 rows)",
+      "Table A6",
+      "Section 6.1-6.3 counts"
+    ],
+    "max_abs_difference_to_paper": 0,
+    "tests": "tests/test_paper_tables.py"
+  },
+  "release_assets": {
+    "base_commit": "5ece7da9caf41e9751f70e296a78b5d9d9c71d85",
+    "pytest": {
+      "passed": 66,
+      "skipped": 4
+    },
+    "cli_help_checks": 13,
+    "original_training_configs_accepted": 135,
+    "checks": [
+      "Figures 2 and A1-A3 render as PDF/SVG from the archives and actual loss; visually inspected",
+      "Recommended Table A4 settings equal the per-fold medians",
+      "Table A5 cost summary: 195 models, 196.57694274273183 GPU hours",
+      "Saved-run reuse rejects mismatched model, sensor inputs, folds, seed and training recipe",
+      "Maintained Markdown links, configuration parents and locked dependencies validated"
+    ],
+    "scope": "No retraining or fresh GPU inference; existing experimental scores unchanged"
+  }
+}

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Near-Real-Time Detection and Attribution of Forest Disturbances Using Satellite and Weather Data"
+type: software
+repository-code: "https://github.com/tolipp/ai4good_forest_disturbance"
+authors:
+  - family-names: Cornelius
+    given-names: Joseph
+  - family-names: D'Onofrio
+    given-names: Irene
+  - family-names: Gundersen
+    given-names: Benjamin
+  - family-names: Lippuner
+    given-names: Tobias
+  - family-names: Merlo
+    given-names: Manuela
+preferred-citation:
+  type: generic
+  title: "Near-Real-Time Detection and Attribution of Forest Disturbances Using Satellite and Weather Data"
+  year: 2026
+  authors:
+    - family-names: Cornelius
+      given-names: Joseph
+    - family-names: D'Onofrio
+      given-names: Irene
+    - family-names: Gundersen
+      given-names: Benjamin
+    - family-names: Lippuner
+      given-names: Tobias
+    - family-names: Merlo
+      given-names: Manuela

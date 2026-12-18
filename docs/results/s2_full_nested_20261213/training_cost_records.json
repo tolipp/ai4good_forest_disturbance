@@ -1,0 +1,542 @@
+[
+  {
+    "outer_fold": 0,
+    "validation_fold": 1,
+    "seed": 0,
+    "runtime_seconds": 5626.746086605359,
+    "config_to_checkpoint_seconds": 2496.699446439743,
+    "config_to_prediction_seconds": 2496.57444190979,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 0,
+    "validation_fold": 1,
+    "seed": 1,
+    "runtime_seconds": 2621.9600339108147,
+    "config_to_checkpoint_seconds": 2492.716610431671,
+    "config_to_prediction_seconds": 2492.5906059741974,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 0,
+    "validation_fold": 1,
+    "seed": 2,
+    "runtime_seconds": 2505.4095628950745,
+    "config_to_checkpoint_seconds": 2496.0819816589355,
+    "config_to_prediction_seconds": 2495.957977294922,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 0,
+    "validation_fold": 2,
+    "seed": 0,
+    "runtime_seconds": 2531.7184280441143,
+    "config_to_checkpoint_seconds": 2522.396032810211,
+    "config_to_prediction_seconds": 2522.2710285186768,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 0,
+    "validation_fold": 2,
+    "seed": 1,
+    "runtime_seconds": 2830.3043937850744,
+    "config_to_checkpoint_seconds": 2521.4878492355347,
+    "config_to_prediction_seconds": 2521.363844871521,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 0,
+    "validation_fold": 2,
+    "seed": 2,
+    "runtime_seconds": 2647.008336418774,
+    "config_to_checkpoint_seconds": 2517.80349111557,
+    "config_to_prediction_seconds": 2517.6794867515564,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 0,
+    "validation_fold": 3,
+    "seed": 0,
+    "runtime_seconds": 2523.633157981094,
+    "config_to_checkpoint_seconds": 2514.2093245983124,
+    "config_to_prediction_seconds": 2514.0853202342987,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 0,
+    "validation_fold": 3,
+    "seed": 1,
+    "runtime_seconds": 2517.8363577169366,
+    "config_to_checkpoint_seconds": 2508.394113779068,
+    "config_to_prediction_seconds": 2508.2631092071533,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 0,
+    "validation_fold": 3,
+    "seed": 2,
+    "runtime_seconds": 2523.308291454334,
+    "config_to_checkpoint_seconds": 2513.887269258499,
+    "config_to_prediction_seconds": 2513.7632648944855,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 0,
+    "validation_fold": 4,
+    "seed": 0,
+    "runtime_seconds": 2388.578395374585,
+    "config_to_checkpoint_seconds": 2379.2794506549835,
+    "config_to_prediction_seconds": 2379.182447195053,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 0,
+    "validation_fold": 4,
+    "seed": 1,
+    "runtime_seconds": 2525.4436971279792,
+    "config_to_checkpoint_seconds": 2396.095947742462,
+    "config_to_prediction_seconds": 2395.997944355011,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 0,
+    "validation_fold": 4,
+    "seed": 2,
+    "runtime_seconds": 2393.804879595991,
+    "config_to_checkpoint_seconds": 2384.670661211014,
+    "config_to_prediction_seconds": 2384.5756578445435,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 1,
+    "validation_fold": 0,
+    "seed": 0,
+    "runtime_seconds": 2500.3551267618313,
+    "config_to_checkpoint_seconds": 2491.2014622688293,
+    "config_to_prediction_seconds": 2491.0684576034546,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 1,
+    "validation_fold": 0,
+    "seed": 1,
+    "runtime_seconds": 2615.728853563778,
+    "config_to_checkpoint_seconds": 2486.502256631851,
+    "config_to_prediction_seconds": 2486.3742520809174,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 1,
+    "validation_fold": 0,
+    "seed": 2,
+    "runtime_seconds": 2626.9836978400126,
+    "config_to_checkpoint_seconds": 2497.726662635803,
+    "config_to_prediction_seconds": 2497.6026582717896,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 1,
+    "validation_fold": 2,
+    "seed": 0,
+    "runtime_seconds": 2530.033180057071,
+    "config_to_checkpoint_seconds": 2520.5635735988617,
+    "config_to_prediction_seconds": 2520.436569213867,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 1,
+    "validation_fold": 2,
+    "seed": 1,
+    "runtime_seconds": 2525.9473802051507,
+    "config_to_checkpoint_seconds": 2516.254498720169,
+    "config_to_prediction_seconds": 2516.125494003296,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 1,
+    "validation_fold": 2,
+    "seed": 2,
+    "runtime_seconds": 2523.0301770926453,
+    "config_to_checkpoint_seconds": 2513.730344772339,
+    "config_to_prediction_seconds": 2513.6033403873444,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 1,
+    "validation_fold": 3,
+    "seed": 0,
+    "runtime_seconds": 2525.5029025659896,
+    "config_to_checkpoint_seconds": 2516.075400352478,
+    "config_to_prediction_seconds": 2515.9493958950043,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 1,
+    "validation_fold": 3,
+    "seed": 1,
+    "runtime_seconds": 2644.26818386605,
+    "config_to_checkpoint_seconds": 2514.8773069381714,
+    "config_to_prediction_seconds": 2514.7503023147583,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 1,
+    "validation_fold": 3,
+    "seed": 2,
+    "runtime_seconds": 2641.302448875271,
+    "config_to_checkpoint_seconds": 2511.8611884117126,
+    "config_to_prediction_seconds": 2511.733183860779,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 1,
+    "validation_fold": 4,
+    "seed": 0,
+    "runtime_seconds": 2399.6071607507765,
+    "config_to_checkpoint_seconds": 2390.2638776302338,
+    "config_to_prediction_seconds": 2390.170874118805,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 1,
+    "validation_fold": 4,
+    "seed": 1,
+    "runtime_seconds": 2407.66100116726,
+    "config_to_checkpoint_seconds": 2398.179239988327,
+    "config_to_prediction_seconds": 2398.0852365493774,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 1,
+    "validation_fold": 4,
+    "seed": 2,
+    "runtime_seconds": 2514.8970298417844,
+    "config_to_checkpoint_seconds": 2385.692948818207,
+    "config_to_prediction_seconds": 2385.6009454727173,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 2,
+    "validation_fold": 0,
+    "seed": 0,
+    "runtime_seconds": 2519.8097422299907,
+    "config_to_checkpoint_seconds": 2510.9676122665405,
+    "config_to_prediction_seconds": 2510.8446078300476,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 2,
+    "validation_fold": 0,
+    "seed": 1,
+    "runtime_seconds": 2642.2763723931275,
+    "config_to_checkpoint_seconds": 2513.117524623871,
+    "config_to_prediction_seconds": 2512.941518306732,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 2,
+    "validation_fold": 0,
+    "seed": 2,
+    "runtime_seconds": 2523.837347989902,
+    "config_to_checkpoint_seconds": 2514.7714862823486,
+    "config_to_prediction_seconds": 2514.6474816799164,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 2,
+    "validation_fold": 1,
+    "seed": 0,
+    "runtime_seconds": 2525.531020061113,
+    "config_to_checkpoint_seconds": 2516.3241877555847,
+    "config_to_prediction_seconds": 2516.1991832256317,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 2,
+    "validation_fold": 1,
+    "seed": 1,
+    "runtime_seconds": 2652.528949651867,
+    "config_to_checkpoint_seconds": 2523.463497877121,
+    "config_to_prediction_seconds": 2523.3384935855865,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 2,
+    "validation_fold": 1,
+    "seed": 2,
+    "runtime_seconds": 2523.3373423852026,
+    "config_to_checkpoint_seconds": 2514.1922817230225,
+    "config_to_prediction_seconds": 2514.0572769641876,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 2,
+    "validation_fold": 3,
+    "seed": 0,
+    "runtime_seconds": 2524.507537898142,
+    "config_to_checkpoint_seconds": 2515.4847943782806,
+    "config_to_prediction_seconds": 2515.3547897338867,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 2,
+    "validation_fold": 3,
+    "seed": 1,
+    "runtime_seconds": 2693.9986509289593,
+    "config_to_checkpoint_seconds": 2564.3027970790863,
+    "config_to_prediction_seconds": 2564.1747925281525,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 2,
+    "validation_fold": 3,
+    "seed": 2,
+    "runtime_seconds": 2530.3417971590534,
+    "config_to_checkpoint_seconds": 2521.2825598716736,
+    "config_to_prediction_seconds": 2521.1595554351807,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 2,
+    "validation_fold": 4,
+    "seed": 0,
+    "runtime_seconds": 2420.2278454531915,
+    "config_to_checkpoint_seconds": 2410.88370347023,
+    "config_to_prediction_seconds": 2410.7917001247406,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 2,
+    "validation_fold": 4,
+    "seed": 1,
+    "runtime_seconds": 2424.349727221299,
+    "config_to_checkpoint_seconds": 2414.8880174160004,
+    "config_to_prediction_seconds": 2414.7920141220093,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 2,
+    "validation_fold": 4,
+    "seed": 2,
+    "runtime_seconds": 2545.666299832985,
+    "config_to_checkpoint_seconds": 2416.2755060195923,
+    "config_to_prediction_seconds": 2416.179502725601,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 3,
+    "validation_fold": 0,
+    "seed": 0,
+    "runtime_seconds": 2512.7490252470598,
+    "config_to_checkpoint_seconds": 2503.560032606125,
+    "config_to_prediction_seconds": 2503.437028169632,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 3,
+    "validation_fold": 0,
+    "seed": 1,
+    "runtime_seconds": 2652.1947185262106,
+    "config_to_checkpoint_seconds": 2522.005060195923,
+    "config_to_prediction_seconds": 2521.8730552196503,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 3,
+    "validation_fold": 0,
+    "seed": 2,
+    "runtime_seconds": 2657.8625287553295,
+    "config_to_checkpoint_seconds": 2527.168086528778,
+    "config_to_prediction_seconds": 2527.024080991745,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 3,
+    "validation_fold": 1,
+    "seed": 0,
+    "runtime_seconds": 2558.225048169028,
+    "config_to_checkpoint_seconds": 2547.1529393196106,
+    "config_to_prediction_seconds": 2547.0029335021973,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 3,
+    "validation_fold": 1,
+    "seed": 1,
+    "runtime_seconds": 2552.4733226615936,
+    "config_to_checkpoint_seconds": 2541.2539994716644,
+    "config_to_prediction_seconds": 2541.10799407959,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 3,
+    "validation_fold": 1,
+    "seed": 2,
+    "runtime_seconds": 2560.903451738879,
+    "config_to_checkpoint_seconds": 2550.2035191059113,
+    "config_to_prediction_seconds": 2550.0645139217377,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 3,
+    "validation_fold": 2,
+    "seed": 0,
+    "runtime_seconds": 2606.7683360469528,
+    "config_to_checkpoint_seconds": 2594.790019273758,
+    "config_to_prediction_seconds": 2594.647013902664,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 3,
+    "validation_fold": 2,
+    "seed": 1,
+    "runtime_seconds": 2594.383218738716,
+    "config_to_checkpoint_seconds": 2584.0882403850555,
+    "config_to_prediction_seconds": 2583.963235616684,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 3,
+    "validation_fold": 2,
+    "seed": 2,
+    "runtime_seconds": 2647.817530891858,
+    "config_to_checkpoint_seconds": 2518.7766003608704,
+    "config_to_prediction_seconds": 2518.6475954055786,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 3,
+    "validation_fold": 4,
+    "seed": 0,
+    "runtime_seconds": 2407.364037898835,
+    "config_to_checkpoint_seconds": 2398.2321355342865,
+    "config_to_prediction_seconds": 2398.138132095337,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 3,
+    "validation_fold": 4,
+    "seed": 1,
+    "runtime_seconds": 2407.936648193281,
+    "config_to_checkpoint_seconds": 2398.8098635673523,
+    "config_to_prediction_seconds": 2398.7158601284027,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 3,
+    "validation_fold": 4,
+    "seed": 2,
+    "runtime_seconds": 2413.4319601990283,
+    "config_to_checkpoint_seconds": 2404.271655321121,
+    "config_to_prediction_seconds": 2404.17165184021,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 4,
+    "validation_fold": 0,
+    "seed": 0,
+    "runtime_seconds": 2361.8004355910234,
+    "config_to_checkpoint_seconds": 2352.6727871894836,
+    "config_to_prediction_seconds": 2352.54478263855,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 4,
+    "validation_fold": 0,
+    "seed": 1,
+    "runtime_seconds": 2358.1066175219603,
+    "config_to_checkpoint_seconds": 2348.7286064624786,
+    "config_to_prediction_seconds": 2348.602602005005,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 4,
+    "validation_fold": 0,
+    "seed": 2,
+    "runtime_seconds": 2356.1961929881945,
+    "config_to_checkpoint_seconds": 2346.944398880005,
+    "config_to_prediction_seconds": 2346.817394256592,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 4,
+    "validation_fold": 1,
+    "seed": 0,
+    "runtime_seconds": 2660.2185424780473,
+    "config_to_checkpoint_seconds": 2351.4209105968475,
+    "config_to_prediction_seconds": 2351.2889058589935,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 4,
+    "validation_fold": 1,
+    "seed": 1,
+    "runtime_seconds": 2492.861304268241,
+    "config_to_checkpoint_seconds": 2363.4878919124603,
+    "config_to_prediction_seconds": 2363.362887620926,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 4,
+    "validation_fold": 1,
+    "seed": 2,
+    "runtime_seconds": 2370.1096757277846,
+    "config_to_checkpoint_seconds": 2360.7422642707825,
+    "config_to_prediction_seconds": 2360.6212599277496,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 4,
+    "validation_fold": 2,
+    "seed": 0,
+    "runtime_seconds": 2503.1384385861456,
+    "config_to_checkpoint_seconds": 2373.797734260559,
+    "config_to_prediction_seconds": 2373.6757299900055,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 4,
+    "validation_fold": 2,
+    "seed": 1,
+    "runtime_seconds": 2499.615167513024,
+    "config_to_checkpoint_seconds": 2370.137645959854,
+    "config_to_prediction_seconds": 2370.008641242981,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 4,
+    "validation_fold": 2,
+    "seed": 2,
+    "runtime_seconds": 2504.330895125866,
+    "config_to_checkpoint_seconds": 2374.9077682495117,
+    "config_to_prediction_seconds": 2374.7837636470795,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 4,
+    "validation_fold": 3,
+    "seed": 0,
+    "runtime_seconds": 2499.9418562990613,
+    "config_to_checkpoint_seconds": 2370.4965212345123,
+    "config_to_prediction_seconds": 2370.3715167045593,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 4,
+    "validation_fold": 3,
+    "seed": 1,
+    "runtime_seconds": 2507.856862831861,
+    "config_to_checkpoint_seconds": 2378.302772283554,
+    "config_to_prediction_seconds": 2378.1757678985596,
+    "resource_files": []
+  },
+  {
+    "outer_fold": 4,
+    "validation_fold": 3,
+    "seed": 2,
+    "runtime_seconds": 2501.9560934021138,
+    "config_to_checkpoint_seconds": 2372.437512397766,
+    "config_to_prediction_seconds": 2372.3155081272125,
+    "resource_files": []
+  }
+]

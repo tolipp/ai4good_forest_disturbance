@@ -1,0 +1,51 @@
+{
+  "system": "S1+S2, three-year weather, mean of three seeds, per-fold nested filters",
+  "horizon_days": 30,
+  "season_basis": "annotated event start",
+  "season_months": {
+    "Winter": [
+      12,
+      1,
+      2
+    ],
+    "Spring": [
+      3,
+      4,
+      5
+    ],
+    "Summer": [
+      6,
+      7,
+      8
+    ],
+    "Autumn": [
+      9,
+      10,
+      11
+    ]
+  },
+  "unit": "annotated site-period event; not an independent physical storm or fire",
+  "no_eligible_date": "No eligible prediction date inside the benchmark matching window after applying monitoring bounds",
+  "pre_monitoring_events": "retain",
+  "events": 2377,
+  "alerts": 2331,
+  "detected": 1160,
+  "correct_first_cause": 1032,
+  "same_date_ties": "reference class order, as in Table A6",
+  "source_sha256": {
+    "/zfs/ai4good/datasets/forest_disturbance/labels.parquet": "6b83be541c3e95de5ed9b22fb43fbed9348724d2dc21312fb2b19f8b1ce9549a",
+    "/zfs/ai4good/datasets/forest_disturbance/splits.parquet": "19606d59e10ff6b78a5495c0077ee90639691344c3bc36b6cf0b6898af46bec1",
+    "/zfs/ai4good/datasets/forest_disturbance/zarr_frames.parquet": "9077a1a3b097fb50194fa951612b5b69bdd7d42aa5ca519e4e314af1d64b7e01",
+    "configs/label_mapping.yaml": "fb80a80804947034d77fac962b13efc3ed0da9380fffc3a718584ead668bb509",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/outer_evaluation/fold_0/predictions_three_seed_ensemble.parquet": "a2cf0a052b22c022fcddc18148080249cff0a43ed6381563ede93f140f640ac2",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/outer_evaluation/fold_0/alerts.parquet": "6cc66f972b7dc11801e91ae41cc3d48ab4dda5e63034f4e7da4e41e4fba7dc5e",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/outer_evaluation/fold_1/predictions_three_seed_ensemble.parquet": "83893fac1878a88b59939d431fae7078b1621bff3cee68ea5ce6679319eb66ec",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/outer_evaluation/fold_1/alerts.parquet": "820019d66a23fe9ebf1a2a885408de79b2a4f8c90cfd4e5f79bfddcd97873021",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/outer_evaluation/fold_2/predictions_three_seed_ensemble.parquet": "b6da1b032ee1757680c0fd79598483574974af8c715d27fb2f4e3c0a1883225b",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/outer_evaluation/fold_2/alerts.parquet": "d3b7bf839bb6038e2379e60c8e0e7f69f5933bcf2054b8c5ff85567113d8db2d",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/outer_evaluation/fold_3/predictions_three_seed_ensemble.parquet": "9c75c5ee1f383aeed037465341a3d4e3fed0f68a6bb02bca856b62670eda8d07",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/outer_evaluation/fold_3/alerts.parquet": "93152d6e4d9fd7feaa4aae683fb2ca6d36734e34912a7cd044c5cbc93cba82e8",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/outer_evaluation/fold_4/predictions_three_seed_ensemble.parquet": "0572395bfb6dc80bed864942dfb3d252d52517f1f4207e914f2a94d07e898daa",
+    "/zfs/ai4good/student/tolipp/work/experiments/nested_filter_release_C/outer_evaluation/fold_4/alerts.parquet": "62a531a44200b2e727c6623f9770959f518ad86827c36fbe6cf353d3b83dafba"
+  }
+}

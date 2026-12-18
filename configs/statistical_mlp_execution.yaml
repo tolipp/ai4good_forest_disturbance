@@ -1,0 +1,13 @@
+# Same baseline training settings; faster batching and evaluation.
+extends: statistical_mlp.yaml
+run_name: statistical_mlp_execution
+output_root: ${FD_WORK}/runs
+data:
+  num_workers: 0
+  batch_preparation: vectorized_pixel
+  persistent_iterator: true
+logger:
+  kind: csv
+  project: forest-disturbance
+runtime:
+  cpu_threads: 2

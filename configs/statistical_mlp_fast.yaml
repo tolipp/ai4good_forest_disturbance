@@ -1,0 +1,29 @@
+# Same baseline model; larger batches, warm-up/cosine schedule and 20 epochs.
+extends: statistical_mlp.yaml
+run_name: statistical_mlp_fast
+output_root: ${FD_WORK}/runs
+data:
+  batch_size: 4096
+  val_batch_size: 32768
+  num_workers: 0
+  batch_preparation: device_pixel
+  persistent_iterator: true
+optimizer:
+  lr: 0.003
+training:
+  baseline_optimization: true
+  fused_optimizer: true
+  warmup_fraction: 0.05
+  min_lr_ratio: 0.1
+  cuda_graph_model: true
+trainer:
+  accelerator: gpu
+  max_epochs: 20
+  gradient_clip_val: 1.0
+  enable_progress_bar: false
+  checkpoint_every_n_epochs: 1
+logger:
+  kind: csv
+  project: forest-disturbance
+runtime:
+  cpu_threads: 2

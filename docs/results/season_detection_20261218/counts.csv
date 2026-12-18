@@ -1,0 +1,25 @@
+cause,season,events,detected,correct_first_cause,no_eligible_date
+Clear-cutting,Winter,67,23,23,8
+Clear-cutting,Spring,271,127,117,19
+Clear-cutting,Summer,123,61,57,2
+Clear-cutting,Autumn,114,42,38,3
+Thinning,Winter,20,1,1,2
+Thinning,Spring,145,46,37,1
+Thinning,Summer,64,20,18,1
+Thinning,Autumn,21,3,1,1
+Salvage logging,Winter,81,28,25,7
+Salvage logging,Spring,302,130,107,7
+Salvage logging,Summer,104,40,32,2
+Salvage logging,Autumn,72,16,12,9
+Wildfire,Winter,12,2,0,4
+Wildfire,Spring,2,1,0,0
+Wildfire,Summer,77,67,67,0
+Wildfire,Autumn,201,167,167,0
+Wind damage,Winter,140,46,45,31
+Wind damage,Spring,70,34,28,9
+Wind damage,Summer,89,28,5,0
+Wind damage,Autumn,123,50,50,1
+Biotic damage,Winter,12,8,8,0
+Biotic damage,Spring,70,51,41,0
+Biotic damage,Summer,131,112,105,0
+Biotic damage,Autumn,66,57,48,0

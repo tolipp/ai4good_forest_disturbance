@@ -1,0 +1,5 @@
+# Sensor ablation: retain weather, targets, model and fixed operational filter.
+extends: hourly_weather_multiyear.yaml
+data:
+  sensors: [s2]
+run_name: hourly_weather_multiyear_s2

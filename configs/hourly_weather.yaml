@@ -1,0 +1,8 @@
+# Normal model extended with acquisition-aligned hourly weather summaries.
+extends: causal_pixel_spatial_unpooled.yaml
+data:
+  hourly_weather_cache: ${FD_WORK}/cache/hourly_weather
+model:
+  name: hourly_weather
+  weather_encoder: summaries
+run_name: hourly_weather_summaries

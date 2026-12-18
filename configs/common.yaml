@@ -1,0 +1,44 @@
+# Shared data, loss and operational scoring settings.
+seed: 0
+data:
+  root: ${DISFOR_DATA_ROOT}
+  label_mapping: configs/label_mapping.yaml
+  fold: 0
+  target_sensors: [s2]
+  days_before: 30
+  years_context: 1
+  days_context: 15
+loss:
+  forget_days: 215
+  transition_days: 30
+optimizer:
+  weight_decay: 0.01
+trainer:
+  devices: 1
+  precision: bf16-mixed
+  limit_train_batches: 1.0
+logger:
+  entity: null
+  offline: false
+evaluation:
+  horizons_days: [14, 30, 60, 365]
+  operational:
+    alpha:
+      Clear Cut: 0.05
+      Thinning: 0.05
+      Salvage: 0.77
+      Wildfire: 0.86
+      Wind: 0.2
+      Biotic: 0.65
+    threshold:
+      Clear Cut: 8.0
+      Thinning: 12.0
+      Salvage: 1.0
+      Wildfire: 2.0
+      Wind: 6.0
+      Biotic: 5.0
+    rest_period_days: 365
+    binary_alpha: 0.38
+    binary_threshold: 9.0
+    t_before_days: 14
+    start_offset_years: 1

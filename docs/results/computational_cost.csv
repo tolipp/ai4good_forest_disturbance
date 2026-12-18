@@ -1,0 +1,10 @@
+row,runs,parameters,median_minutes_per_run,min_minutes,max_minutes,total_minutes,peak_allocated_gib,run_folders
+original_mlp,5,57607,190.7,183.4,190.9,942,,begund/runs/upstream_baseline_all_folds_20261012 (folds 1-4) + upstream_baseline_4aede547_fold0_20261012
+retrained_mlp,5,57607,1.6,1.4,1.6,8,,begund/runs/baseline_scaling_20261011/scaled_b4096_20epochs + baseline_cross_validation_20261011 (folds 1-4)
+transformer_optical_none,5,2387591,51.3,49.1,51.4,254,23.68,sources of S2_none_seed0 in experiment_settings.json
+transformer_optical_radar_none,15,2405895,78.1,75.5,78.9,1165,28.93,sources of S1S2_none_mean3 in experiment_settings.json
+transformer_optical_radar_weather1,15,2442247,79.4,76.9,80.2,1187,29.07,sources of S1S2_weather1_mean3 in experiment_settings.json
+transformer_optical_radar_weather3,15,2447623,79.2,76.7,83.0,1185,29.07,"tolipp/work/runs/multiyear_{fold0,seed1,seed2}"
+transformer_optical_weather3,15,2429319,52.9,50.7,53.7,787,,tolipp/work/experiments/s2_only_20261209 + s2_ensemble_20261210
+inner_three_fold,60,2447623,62.0,58.3,132.9,3802,,tolipp/work/experiments/nested_filter_release_C/runs/outer_*/validation_*/seed_*
+inner_three_fold_optical_weather3,60,2429319,41.67738912701607,39.11573998133341,43.2465003212293,2464.6165645639107,,s2_full_nested_20261213/runs/outer_*/validation_*/seed_*

@@ -1,0 +1,263 @@
+{
+ "note": "Prediction files used for docs/results/paper_tables_20261217/results.json. Paths are the original cluster locations; results.json records each file's SHA-256. Run scripts.paper_tables with a copy of this file whose paths point to your own prediction files.",
+ "rows": [
+  {
+   "id": "original_mlp",
+   "table1": true,
+   "model": "Original MLP",
+   "satellite": "Optical",
+   "weather": "None",
+   "filter": "default",
+   "seeds": 1,
+   "per_fold": {
+    "0": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/upstream_baseline_4aede547_fold0_20261012/training/upstream_4aede547_fold0_20261012-111442/predictions/epoch_009.parquet"
+    ],
+    "1": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/upstream_baseline_all_folds_20261012/fold_1/training/upstream_4aede547_fold1_20261012-182839/predictions/epoch_009.parquet"
+    ],
+    "2": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/upstream_baseline_all_folds_20261012/fold_2/training/upstream_4aede547_fold2_20261012-214002/predictions/epoch_009.parquet"
+    ],
+    "3": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/upstream_baseline_all_folds_20261012/fold_3/training/upstream_4aede547_fold3_20261013-005136/predictions/epoch_009.parquet"
+    ],
+    "4": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/upstream_baseline_all_folds_20261012/fold_4/training/upstream_4aede547_fold4_20261013-040309/predictions/epoch_009.parquet"
+    ]
+   }
+  },
+  {
+   "id": "retrained_mlp",
+   "table1": true,
+   "model": "Retrained MLP",
+   "satellite": "Optical",
+   "weather": "None",
+   "filter": "default",
+   "seeds": 1,
+   "per_fold": {
+    "0": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/baseline_scaling_20261011/scaled_b4096_20epochs/predictions/epoch_019.parquet"
+    ],
+    "1": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/baseline_cross_validation_20261011/fold_1/predictions/epoch_019.parquet"
+    ],
+    "2": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/baseline_cross_validation_20261011/fold_2/predictions/epoch_019.parquet"
+    ],
+    "3": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/baseline_cross_validation_20261011/fold_3/predictions/epoch_019.parquet"
+    ],
+    "4": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/baseline_cross_validation_20261011/fold_4/predictions/epoch_019.parquet"
+    ]
+   }
+  },
+  {
+   "id": "transformer_s2_seed0",
+   "table1": true,
+   "model": "Transformer",
+   "satellite": "Optical",
+   "weather": "None",
+   "filter": "default",
+   "seeds": 1,
+   "per_fold": {
+    "0": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/sentinel2_only_all_folds_20261106/training/fold0_seed0/fold0_seed0_20261107-122655/predictions/epoch_019.parquet"
+    ],
+    "1": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/sentinel2_only_all_folds_20261106/training/fold1_seed0/fold1_seed0_20261107-131832/predictions/epoch_019.parquet"
+    ],
+    "2": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/sentinel2_only_all_folds_20261106/training/fold2_seed0/fold2_seed0_20261107-140955/predictions/epoch_019.parquet"
+    ],
+    "3": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/sentinel2_only_all_folds_20261106/training/fold3_seed0/fold3_seed0_20261107-150127/predictions/epoch_019.parquet"
+    ],
+    "4": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/sentinel2_only_all_folds_20261106/training/fold4_seed0/fold4_seed0_20261107-155259/predictions/epoch_019.parquet"
+    ]
+   }
+  },
+  {
+   "id": "transformer_s1s2_seed0",
+   "table1": true,
+   "model": "Transformer",
+   "satellite": "Optical and radar",
+   "weather": "None",
+   "filter": "default",
+   "seeds": 1,
+   "per_fold": {
+    "0": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/neighbour_sequence_fold0_20261030/experiments/none_seed0/training/none_seed0_20261030-195909/predictions/epoch_019.parquet"
+    ],
+    "1": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/unpooled_cross_validation_20261011/fold_1/training/unpooled_fold1_20261012-000054/predictions/epoch_019.parquet"
+    ],
+    "2": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/unpooled_cross_validation_20261011/fold_2/training/unpooled_fold2_20261012-011919/predictions/epoch_019.parquet"
+    ],
+    "3": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/unpooled_cross_validation_20261011/fold_3/training/unpooled_fold3_20261012-023830/predictions/epoch_019.parquet"
+    ],
+    "4": [
+     "/zfs/ai4good/student/begund/forest_disturbance/runs/unpooled_cross_validation_20261011/fold_4/training/unpooled_fold4_20261012-035716/predictions/epoch_019.parquet"
+    ]
+   }
+  },
+  {
+   "id": "transformer_s1s2_w3_seed0",
+   "table1": true,
+   "model": "Transformer",
+   "satellite": "Optical and radar",
+   "weather": "3 years",
+   "filter": "default",
+   "seeds": 1,
+   "pooled": [
+    "/zfs/ai4good/student/tolipp/work/experiments/branch_check/multiyear_oof/predictions.parquet"
+   ]
+  },
+  {
+   "id": "transformer_s2_w3_seed0",
+   "table1": true,
+   "model": "Transformer",
+   "satellite": "Optical",
+   "weather": "3 years",
+   "filter": "default",
+   "seeds": 1,
+   "per_fold": {
+    "0": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_0/predictions/epoch_019.parquet"
+    ],
+    "1": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_1/predictions/epoch_019.parquet"
+    ],
+    "2": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_2/predictions/epoch_019.parquet"
+    ],
+    "3": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_3/predictions/epoch_019.parquet"
+    ],
+    "4": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_4/predictions/epoch_019.parquet"
+    ]
+   }
+  },
+  {
+   "id": "transformer_s2_w3_ensemble_default",
+   "table1": true,
+   "model": "Transformer",
+   "satellite": "Optical",
+   "weather": "3 years",
+   "filter": "default",
+   "seeds": 3,
+   "per_fold": {
+    "0": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_0/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_0_seed_1/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_0_seed_2/predictions/epoch_019.parquet"
+    ],
+    "1": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_1/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_1_seed_1/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_1_seed_2/predictions/epoch_019.parquet"
+    ],
+    "2": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_2/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_2_seed_1/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_2_seed_2/predictions/epoch_019.parquet"
+    ],
+    "3": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_3/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_3_seed_1/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_3_seed_2/predictions/epoch_019.parquet"
+    ],
+    "4": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_4/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_4_seed_1/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_4_seed_2/predictions/epoch_019.parquet"
+    ]
+   }
+  },
+  {
+   "id": "transformer_s1s2_w3_ensemble_default",
+   "table1": true,
+   "model": "Transformer",
+   "satellite": "Optical and radar",
+   "weather": "3 years",
+   "filter": "default",
+   "seeds": 3,
+   "pooled": [
+    "/zfs/ai4good/student/tolipp/work/experiments/seeds/pooled_ensemble.parquet"
+   ]
+  },
+  {
+   "id": "transformer_s2_w3_ensemble_tuned",
+   "table1": true,
+   "model": "Transformer",
+   "satellite": "Optical",
+   "weather": "3 years",
+   "filter": {
+    "selection_dir": "docs/results/s2_full_nested_20261213/filter_selections"
+   },
+   "seeds": 3,
+   "per_fold": {
+    "0": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_0/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_0_seed_1/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_0_seed_2/predictions/epoch_019.parquet"
+    ],
+    "1": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_1/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_1_seed_1/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_1_seed_2/predictions/epoch_019.parquet"
+    ],
+    "2": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_2/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_2_seed_1/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_2_seed_2/predictions/epoch_019.parquet"
+    ],
+    "3": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_3/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_3_seed_1/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_3_seed_2/predictions/epoch_019.parquet"
+    ],
+    "4": [
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_only_20261209/fold_4/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_4_seed_1/predictions/epoch_019.parquet",
+     "/zfs/ai4good/student/tolipp/work/experiments/s2_ensemble_20261210/fold_4_seed_2/predictions/epoch_019.parquet"
+    ]
+   }
+  },
+  {
+   "id": "transformer_s1s2_w3_ensemble_tuned",
+   "table1": true,
+   "model": "Transformer",
+   "satellite": "Optical and radar",
+   "weather": "3 years",
+   "filter": {
+    "report": "docs/results/nested_filter_release_C/final_report.json"
+   },
+   "seeds": 3,
+   "pooled": [
+    "/zfs/ai4good/student/tolipp/work/experiments/seeds/pooled_ensemble.parquet"
+   ],
+   "first_alert": true
+  },
+  {
+   "id": "transformer_s1s2_w3_seed0_tuned",
+   "table1": false,
+   "model": "Transformer",
+   "satellite": "Optical and radar",
+   "weather": "3 years",
+   "filter": {
+    "report": "docs/results/nested_filter_release_C/final_report.json"
+   },
+   "seeds": 1,
+   "pooled": [
+    "/zfs/ai4good/student/tolipp/work/experiments/branch_check/multiyear_oof/predictions.parquet"
+   ],
+   "note": "Section 6.3 seed-0 comparison under the ensemble's tuned settings"
+  }
+ ]
+}
