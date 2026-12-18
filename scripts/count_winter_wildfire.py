@@ -1,23 +1,44 @@
 """Count unique winter optical training targets and the season of their source fires.
 
 Uses raw benchmark metadata and the released target-selection and label-assignment
-functions. No imagery, model predictions, GPU, or training is required.
+functions, plus the centre-pixel Sentinel-2 scene classes. No reflectance images,
+model predictions, GPU, or training are required.
 """
 
 import argparse
+import hashlib
 import json
 import os
 from pathlib import Path
 
 import polars as pl
+import zarr
 
 from forest_disturbance.config import load_config
 from forest_disturbance.data.frames import select_target_frames
 from forest_disturbance.data.labels import LabelMapping, load_labels, targets_for_dates
-from forest_disturbance.data.sequence_reader import validate_cache_output
+from forest_disturbance.data.sequence_reader import read_aligned_array, validate_cache_output
 from scripts.export_season_counts import sha256
 
 WINTER = (12, 1, 2)
+CLEAR_SCL = (2, 4, 5, 6, 7)
+
+
+def centre_quality(data_root: Path, observations: pl.DataFrame) -> pl.DataFrame:
+    """Read the labelled pixel's SCL using the same native-grid alignment as training."""
+    zarr.config.set({"async.concurrency": 2, "threading.max_workers": 2})
+    rows = []
+    for (sample_id,), group in observations.partition_by("sample_id", as_dict=True).items():
+        ids = sorted(group["zarr_id"].unique().to_list())
+        store = zarr.open_group(data_root / "patches" / f"{sample_id}.zarr", mode="r")
+        # Source [126,126] on the 10 m grid maps to [63,63] in the 20 m SCL.
+        values = read_aligned_array(store["s2_scl"], ids, image_size=1, scale=2).reshape(-1)
+        rows.extend((sample_id, idx, int(scl)) for idx, scl in zip(ids, values, strict=True))
+    return pl.DataFrame(
+        rows,
+        schema={"sample_id": pl.Int64, "zarr_id": pl.Int64, "centre_scl": pl.Int64},
+        orient="row",
+    ).with_columns(pl.col("centre_scl").is_in(CLEAR_SCL).alias("valid_optical"))
 
 
 def count(data_root: Path, config_path: Path):
@@ -77,6 +98,19 @@ def count(data_root: Path, config_path: Path):
         .drop("target_id", "source_age")
         .sort("fold_id", "sample_id", "date", "zarr_id")
     )
+    quality = centre_quality(data_root, observations)
+    observations = observations.join(quality, on=["sample_id", "zarr_id"], how="left")
+    if observations["centre_scl"].null_count():
+        raise ValueError("Missing centre-pixel scene classification")
+    before_quality = observations.height
+    masked = observations.filter(~pl.col("valid_optical")).height
+    quality_sha256 = hashlib.sha256(
+        observations.select("sample_id", "date", "zarr_id", "centre_scl", "valid_optical")
+        .sort("sample_id", "date", "zarr_id")
+        .write_csv()
+        .encode()
+    ).hexdigest()
+    observations = observations.filter(pl.col("valid_optical"))
     counts = (
         folds.select("fold_id")
         .unique()
@@ -95,7 +129,12 @@ def count(data_root: Path, config_path: Path):
     paths = [data_root / n for n in ("labels.parquet", "zarr_frames.parquet", "splits.parquet")]
     paths.extend([config_path, mapping_path])
     provenance = {
-        "definition": "Eligible DJF S2 targets with a wildfire label before hard forgetting",
+        "definition": "Eligible DJF S2 targets with a valid centre-pixel scene class and wildfire label before hard forgetting",
+        "valid_centre_scl": list(CLEAR_SCL),
+        "quality_source": "Raw patches/<sample_id>.zarr/s2_scl; source centre [126,126], native SCL [63,63]",
+        "observations_before_quality_mask": before_quality,
+        "masked_observations_excluded": masked,
+        "centre_quality_rows_sha256": quality_sha256,
         "winter_months": list(WINTER),
         "hard_forget_age_days_exclusive": cutoff,
         "age_basis": "Days since end_evidence; zero during the evidence interval",

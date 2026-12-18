@@ -176,6 +176,11 @@ the sources manifest and pass this config to `scripts.paper_tables --config`. We
 evaluated the combined setting on held-out data; the paper's scores use the per-fold
 selections, and another model needs its own selection.
 
+The evaluation is retrospective and uses archived weather; in operation, weather and
+satellite products arrive with a delay. With k = 1, five causes alert after a single
+confident prediction, so treat an alert as a prompt for a field inspection rather than
+a confirmed cause.
+
 ## Reproducing the paper
 
 | Paper | Command or archive |
